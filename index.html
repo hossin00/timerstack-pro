@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta name="theme-color" content="#f59e0b"/>
+  <link rel="manifest" href="/timerstack-pro/manifest.json"/>
+  <link rel="icon" href="/timerstack-pro/favicon.ico"/>
+  <title>TimerStack Pro</title>
+  <style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Inter',sans-serif;background:#080810}</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"/>
+  <script type="module" crossorigin src="/timerstack-pro/assets/index-CuJ94vOV.js"></script>
+  <link rel="stylesheet" crossorigin href="/timerstack-pro/assets/index-dxG9wldt.css">
+</head>
+<body>
+  <div id="root"></div>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/timerstack-pro/sw.js', { scope: '/timerstack-pro/' });
+      });
+    }
+  </script>
+</body>
+</html>
